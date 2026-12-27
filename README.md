@@ -30,3 +30,4 @@ The build verifies the release checksum and includes the bundled webR packages
 from [the r-wasm repository](https://repo.r-wasm.org/) for R 4.6. To serve the
 build locally, use an HTTP server at `localhost`; opening the index as a file
 cannot start its service worker.
+
